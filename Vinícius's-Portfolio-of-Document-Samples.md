@@ -5,3 +5,4 @@ Here is my documentation.
 |col1|col2|col3
 ---|---|---
 hi|hello|bye
+
